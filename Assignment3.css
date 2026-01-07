@@ -1,0 +1,44 @@
+body {
+  background-color: cadetblue;
+}
+
+table {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+th {
+  border-bottom: 1px solid black;
+}
+td {
+  border-bottom: 1px solid black;
+  text-align: left;
+  padding: 8px;
+}
+tr:nth-child(even) {
+  background-color: darkgray;
+}
+
+.employee-table {
+  width: 100%;
+  max-width: 700px;
+}
+
+.registration-form {
+  max-width: 700px;
+  width: 100%;
+  border: 1px solid black;
+  padding: 15px 0 15px 5px;
+}
+
+input:focus {
+  outline: none;
+  border-color: darkgray;
+}
+
+.input-bg {
+  background-color: beige;
+}
+.submit-btn {
+  background-color: greenyellow;
+  font-weight: bold;
+}

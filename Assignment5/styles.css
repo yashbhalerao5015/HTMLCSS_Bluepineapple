@@ -1,0 +1,166 @@
+body {
+  background-color: antiquewhite;
+  padding: 0;
+  margin: 0;
+}
+
+.header {
+  background-color: chocolate;
+}
+.header h1 {
+  text-align: center;
+}
+.line {
+  height: 2px;
+  border-width: 0;
+
+  background-color: rgb(235, 147, 41);
+}
+.navbar {
+  text-align: center;
+}
+.navbar ul {
+  list-style-type: none;
+}
+
+.navbar li {
+  display: inline-block;
+  border-right: 1px solid black;
+}
+
+.navbar a {
+  display: block;
+  padding: 15px 25px;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: bisque;
+}
+
+.navbar li:nth-child(3) {
+  border-right: 0px;
+}
+.home {
+  display: flex;
+
+  width: 45%;
+  padding: 10px;
+}
+
+.heading {
+  font-weight: bold;
+  font-size: 50px;
+}
+
+.name {
+  background-color: rgb(243, 162, 104);
+  padding: 4px;
+  border-radius: 15px;
+}
+
+.img {
+  border-radius: 10rem;
+  width: 225px;
+  margin-left: 10px;
+}
+
+.hobbies {
+  padding: 10px;
+}
+
+.hobbies span {
+  font-weight: bold;
+}
+main {
+  min-height: 67vh;
+}
+.project-heading {
+  text-align: center;
+  text-decoration: underline;
+}
+
+.contact-heading {
+  text-align: center;
+
+  text-decoration: underline;
+}
+.grid {
+  display: grid;
+
+  grid-gap: 20px;
+  background-color: burlywood;
+  padding: 10px;
+}
+.projects {
+  background-color: antiquewhite;
+  text-align: center;
+  padding: 3px;
+  font-size: 25px;
+}
+.contct {
+  display: flex;
+  justify-content: center;
+}
+.contact-form {
+  display: inline-block;
+  text-align: left;
+
+  border: 1px solid black;
+  margin: 10px;
+  padding: 15px;
+}
+
+.contact-form input {
+  background-color: blanchedalmond;
+}
+.contact-form textarea {
+  background-color: blanchedalmond;
+}
+
+.contact-form button {
+  display: block;
+  background-color: greenyellow;
+  font-weight: bold;
+  margin: auto;
+}
+
+footer {
+  padding: 10px;
+  background-color: chocolate;
+  text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+  .navbar li {
+    display: block;
+    border-right: none;
+    border-bottom: 1px solid black;
+  }
+
+  .navbar li:last-child {
+    border-bottom: none;
+  }
+
+  .home {
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .heading {
+    font-size: 35px;
+  }
+
+  .img {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+
+  .grid {
+    grid-template-columns: auto auto;
+  }
+}
